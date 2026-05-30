@@ -1,0 +1,10 @@
+# Build artifacts
+/target
+
+# Editor / OS noise
+.DS_Store
+*.swp
+*~
+
+# Personal session notes (kept local, not part of the published project)
+CLAUDE.md
