@@ -1,5 +1,7 @@
 # torus
 
+![torus demo](assets/demo.gif)
+
 ASCII 3D effects that fill empty terminals, tmux panes, and
 [muxpad](https://github.com/ohadpr) mosaics.
 
