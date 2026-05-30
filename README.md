@@ -3,7 +3,7 @@
 ![torus demo](assets/demo.gif)
 
 ASCII 3D effects that fill empty terminals, tmux panes, and
-[muxpad](https://github.com/ohadpr) mosaics.
+[muxpad](https://github.com/ohadpr/muxpad) mosaics.
 
 It exists for one reason: idle terminals are boring. Point `torus` at a spare
 split and it spins an anti-aliased 3D shape there until you need the pane back.
